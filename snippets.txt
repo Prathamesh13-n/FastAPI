@@ -1,0 +1,16 @@
+posts:list[dict] = [
+    {
+        "id": 1 ,
+        "author" :"ViperX",
+        "tittle": "Learing the fastapi",
+        "content" : "how to used in websites a fastapi",
+        "started" : "DEC 21 2026",
+      },
+      {
+        "id": 2,
+        "author" :"ViperX",
+        "tittle": "Learing the fastapis",
+        "content" : "how to used in websites a fastapi",
+        "started" : "DEC 22 2026",
+      }
+]
